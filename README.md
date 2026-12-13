@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./images/githubbanner-v2.png" alt="SARABEL Informatika Banner" width="100%">
+  <img src="./images/githubbanner-v3.png" alt="SARABEL Informatika Banner" width="100%">
 </p>
 
 <br>
